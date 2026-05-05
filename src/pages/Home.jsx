@@ -1,7 +1,15 @@
+import Navbar from '../components/Navbar'
+import Hero from '../components/Hero'
 import Grid from '../components/Grid'
 
 function Home() {
-  return <Grid />
+  return (
+    <div className="bg-zinc-950">
+      <Navbar />
+      <Hero />
+      <Grid />
+    </div>
+  )
 }
 
 export default Home
